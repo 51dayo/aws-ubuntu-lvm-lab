@@ -1,0 +1,23 @@
+# Terraform
+terraform/.terraform/
+terraform/.terraform.lock.hcl.bak
+terraform/terraform.tfstate
+terraform/terraform.tfstate.backup
+terraform/terraform.tfstate.*.backup
+terraform/*.tfplan
+terraform/crash.log
+terraform/terraform.tfvars
+terraform/*.auto.tfvars
+
+# Secrets / keys
+*.pem
+*.pub
+!terraform.tfvars.example
+.env
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
